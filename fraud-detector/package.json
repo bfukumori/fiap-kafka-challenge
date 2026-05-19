@@ -1,0 +1,26 @@
+{
+  "name": "fraud-detector",
+  "version": "1.0.0",
+  "description": "Detector de fraude para teste de integração com Kafka",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "kafka",
+    "fiap"
+  ],
+  "author": "Bruno Fukumori",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.1.2",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}

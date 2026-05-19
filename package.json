@@ -1,0 +1,25 @@
+{
+  "name": "kafka-challenge",
+  "version": "1.0.0",
+  "description": "FIAP Kafka Challenge",
+  "main": "index.js",
+  "scripts": {
+    "orders": "pnpm --filter orders-generator start",
+    "fraud": "pnpm --filter fraud-detector start",
+    "security": "pnpm --filter security-service start"
+  },
+  "keywords": [
+    "kafka",
+    "fiap"
+  ],
+  "author": "Bruno Fukumori",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.1.2",
+      "onFail": "download"
+    }
+  },
+  "type": "module"
+}

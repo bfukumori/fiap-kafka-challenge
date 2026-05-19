@@ -1,0 +1,29 @@
+{
+  "name": "orders-generator",
+  "version": "1.0.0",
+  "description": "Gerador de ordens fictícias para teste de integração com Kafka",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "kafka",
+    "fiap"
+  ],
+  "author": "Bruno Fukumori",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.1.2",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0"
+  }
+}

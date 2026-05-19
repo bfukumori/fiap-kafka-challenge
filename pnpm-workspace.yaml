@@ -1,0 +1,4 @@
+packages:
+  - "orders-generator"
+  - "fraud-detector"
+  - "security-service"
